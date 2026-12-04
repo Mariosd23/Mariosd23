@@ -3,7 +3,7 @@
 **AI Engineer & Data Scientist**  
 Production LLM systems, multi-agent workflows, data engineering and applied machine learning.
 
-I design and operate QA-gated AI platforms: structured output, retrieval and verification layers, deterministic controls, asynchronous jobs, document automation, telemetry and tests. My background combines an **MSc in Data Science** with 6+ years across insurance analytics, applied AI and blockchain engineering.
+I design and operate QA-gated AI platforms: structured output, retrieval and verification layers, deterministic controls, asynchronous jobs, document automation, telemetry and tests. My background combines an **MSc in Data Science** with 4+ years across insurance analytics, applied AI and blockchain engineering.
 
 **Portfolio:** [mariosd23.github.io](https://mariosd23.github.io/)  
 **LinkedIn:** [marios-ntinoulis](https://www.linkedin.com/in/marios-ntinoulis)  
