@@ -13,9 +13,9 @@ I design and operate QA-gated AI platforms: structured output, retrieval and ver
 
 ### AI systems
 
-- **StockAnalyst Agents** — multi-source financial-data pipelines, deterministic indicators, structured LLM reports and asynchronous agent integrations. Clean migration validated with **581 Python tests, 361 subtests and 207 TypeScript tests passing**. *Private pending publication.*
-- **AI Proposal Automation** — production insurance research and document workflow with provider fan-out, identity resolution, branded DOCX/PPTX/PDF generation and per-job QA. *Private employer system.*
-- **Signal Trade Bot** — Telegram/TradingView ingestion, Claude structured decisions, deterministic risk controls, approval workflows and execution adapters. *Private pending publication.*
+- **[StockAnalyst Agents](https://github.com/Mariosd23/stockanalyst-agents-showcase)** — multi-source financial-data pipelines, deterministic indicators, structured LLM reports and asynchronous agent integrations. Clean migration validated with **581 Python tests, 361 subtests and 207 TypeScript tests passing**. *Public showcase; source code remains private.*
+- **[AI Proposal Automation](https://github.com/Mariosd23/ai-proposal-automation-showcase)** — production insurance research and document workflow with provider fan-out, identity resolution, branded DOCX/PPTX/PDF generation and per-job QA. *Public case study; employer code remains private.*
+- **[Signal Trade Bot](https://github.com/Mariosd23/signal-trade-bot-showcase)** — Telegram/TradingView ingestion, Claude structured decisions, deterministic risk controls, approval workflows and execution adapters. *Public showcase; source code remains private.*
 
 ### Open source and applied ML
 
@@ -24,6 +24,9 @@ I design and operate QA-gated AI platforms: structured output, retrieval and ver
 - **[3D AI Studio Skill](https://github.com/Mariosd23/3daistudio_skill)** — Python client and MCP server for text-to-3D and image-to-3D generation.
 - **[Expedia Hotel Recommendations](https://github.com/Mariosd23/expedia-hotel-recommendations)** — Word2Vec context-window recommendation evaluated against popularity, Markov and last-click baselines.
 - **[Logo Classification](https://github.com/Mariosd23/logo-classification)** — MobileNetV2 transfer learning on Flickr Logos 27.
+- **[Lift Nation Army](https://github.com/Mariosd23/lift-nation-army-showcase)** — production gym-booking PWA with verified users and bookings; public case study and safe screenshot.
+- **[GetThere](https://github.com/Mariosd23/getthere-showcase)** — Athens multimodal transit platform with 8,421 stops and 78,297 connections; public case study and approved screenshots.
+- **[PriceProof](https://github.com/Mariosd23/priceproof-showcase)** — applied AI retail-price verification with 17 regression tests; documentation-only showcase.
 
 ## Core stack
 
