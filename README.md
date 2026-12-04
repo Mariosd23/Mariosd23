@@ -27,6 +27,7 @@ I design and operate QA-gated AI platforms: structured output, retrieval and ver
 - **[Lift Nation Army](https://github.com/Mariosd23/lift-nation-army-showcase)** — production gym-booking PWA with verified users and bookings; public case study and safe screenshot.
 - **[GetThere](https://github.com/Mariosd23/getthere-showcase)** — Athens multimodal transit platform with 8,421 stops and 78,297 connections; public case study and approved screenshots.
 - **[PriceProof](https://github.com/Mariosd23/priceproof-showcase)** — applied AI retail-price verification with 17 regression tests; documentation-only showcase.
+- **[Prospect Sniper](https://github.com/Mariosd23/prospect-sniper-showcase)** — local Greek company prospecting with ΓΕΜΗ ingestion, PDF/OCR evidence extraction, caching and exports; 19 focused tests passed.
 
 ## Core stack
 
