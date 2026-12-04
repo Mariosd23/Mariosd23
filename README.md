@@ -1,0 +1,38 @@
+# Marios Ntinoulis
+
+**AI Engineer & Data Scientist**  
+Production LLM systems, multi-agent workflows, data engineering and applied machine learning.
+
+I design and operate QA-gated AI platforms: structured output, retrieval and verification layers, deterministic controls, asynchronous jobs, document automation, telemetry and tests. My background combines an **MSc in Data Science** with 6+ years across insurance analytics, applied AI and blockchain engineering.
+
+**Portfolio:** [mariosd23.github.io](https://mariosd23.github.io/)  
+**LinkedIn:** [marios-ntinoulis](https://www.linkedin.com/in/marios-ntinoulis)  
+**Email:** [mariosdin@gmail.com](mailto:mariosdin@gmail.com)
+
+## Selected work
+
+### AI systems
+
+- **StockAnalyst Agents** — multi-source financial-data pipelines, deterministic indicators, structured LLM reports and asynchronous agent integrations. Clean migration validated with **581 Python tests, 361 subtests and 207 TypeScript tests passing**. *Private pending publication.*
+- **AI Proposal Automation** — production insurance research and document workflow with provider fan-out, identity resolution, branded DOCX/PPTX/PDF generation and per-job QA. *Private employer system.*
+- **Signal Trade Bot** — Telegram/TradingView ingestion, Claude structured decisions, deterministic risk controls, approval workflows and execution adapters. *Private pending publication.*
+
+### Open source and applied ML
+
+- **[Cookidoo API Extensions](https://github.com/Mariosd23/cookidoo-api)** — structured guided-cooking settings, custom-recipe workflows, compatibility updates and tests, extending an MIT-licensed upstream API with attribution preserved.
+- **[Blockchain Fraud Detection](https://github.com/Mariosd23/blockchain-fraud-detection)** — BigQuery and PySpark anomaly detection over 1M Ethereum transactions, with batch and streaming paths.
+- **[3D AI Studio Skill](https://github.com/Mariosd23/3daistudio_skill)** — Python client and MCP server for text-to-3D and image-to-3D generation.
+- **[Expedia Hotel Recommendations](https://github.com/Mariosd23/expedia-hotel-recommendations)** — Word2Vec context-window recommendation evaluated against popularity, Markov and last-click baselines.
+- **[Logo Classification](https://github.com/Mariosd23/logo-classification)** — MobileNetV2 transfer learning on Flickr Logos 27.
+
+## Core stack
+
+**AI & LLMs:** Claude, Kimi, MiniMax, OpenAI-compatible APIs, structured output, RAG, tool use, multi-agent orchestration, evaluation sets  
+**Backend & delivery:** Python, FastAPI, Docker, Fly.io, GitHub Actions, ruff, pytest, telemetry  
+**Data & ML:** SQL, pandas, scikit-learn, XGBoost, LightGBM, PySpark, BigQuery, Power BI  
+**Platforms:** GCP, Kubernetes, Salesforce, Microsoft 365 Graph  
+**Blockchain:** Solidity, Foundry, React/wagmi, Chainlink, EVM, BSC, Base, Solana
+
+## Currently
+
+More projects are being migrated from my other GitHub account and previous build sessions. They will be published after the same security, attribution and quality cleanup. The remaining repositories will be tidied later.
