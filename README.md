@@ -29,6 +29,8 @@ I design and operate QA-gated AI platforms: structured output, retrieval and ver
 - **[PriceProof](https://github.com/Mariosd23/priceproof-showcase)** — applied AI retail-price verification with 17 regression tests; documentation-only showcase.
 - **[Prospect Sniper](https://github.com/Mariosd23/prospect-sniper-showcase)** — local Greek company prospecting with ΓΕΜΗ ingestion, PDF/OCR evidence extraction, caching and exports; 19 focused tests passed.
 - **[Standalone Travel Assistant](https://github.com/Mariosd23/standalone-travel-assistant-showcase)** — Kimi/Pydantic AI business-travel workflows with six typed tools, signed approvals and durable booking safeguards; 153 tests passed and 21/21 safety mutations caught.
+- **[Pepper Password Bot](https://github.com/Mariosd23/pepper-password-bot-showcase)** — offline Greek speech transcription with larger-model review, extraction guardrails and deduplicated submission tracking; local prototype.
+- **[BulkDL](https://github.com/Mariosd23/bulkdl-portfolio-showcase)** — lawful browser-assisted batch downloads with resolver fixes, invalid-range recovery and portable loopback-safe launchers.
 
 ## Core stack
 
