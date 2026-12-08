@@ -40,6 +40,3 @@ I design and operate QA-gated AI platforms: structured output, retrieval and ver
 **Platforms:** GCP, Kubernetes, Salesforce, Microsoft 365 Graph  
 **Blockchain:** Solidity, Foundry, React/wagmi, Chainlink, EVM, BSC, Base, Solana
 
-## Currently
-
-More projects are being migrated from my other GitHub account and previous build sessions. They will be published after the same security, attribution and quality cleanup. The remaining repositories will be tidied later.
